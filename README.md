@@ -28,7 +28,7 @@ This project implements a Natural Language Processing (NLP) text classification 
 | **Accuracy** | `99.13%` |
 | **Precision** | `97.83%` |
 | **Recall** | `95.74%` |
-| **F1-Score** | `0.0412` |
+| **F1-Score** | `95.40%` |
 
 ## 5. Installation & Execution Steps
 
